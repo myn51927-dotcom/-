@@ -1,0 +1,6 @@
+{
+  "name": "Rooftop Pigeon Master",
+  "description": "شبیه‌ساز زندگی، پرورش کبوتر، ژنتیک، بازار، مسابقات و جهان‌باز سه‌بعدی با حال‌وهوای ایرانی",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
